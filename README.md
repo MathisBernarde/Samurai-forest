@@ -10,10 +10,11 @@ coucher du soleil dans un camp en forêt japonaise. Il tranche des **fruits** au
 
 ## ⚠️ Version Unity (à aligner en équipe)
 
-Ce projet est configuré pour **Unity 6 LTS** (`ProjectVersion.txt` = `6000.0.58f1`).
-**Tout le monde doit installer la même version exacte** via Unity Hub, sinon le projet
-partagé se casse. Au premier ouverture, Unity ajuste ce fichier à votre version installée :
-mettez-vous d'accord sur une seule version avant de committer la suite. *(Responsable : Léonard.)*
+Ce projet est configuré pour **Unity 6.6** (`ProjectVersion.txt` = `6000.6.9f1`), la version
+installée par l'équipe. C'est une version « Update » (Supported, prête pour la production) ;
+ce n'est pas une LTS stricte (les LTS sont 6.0, 6.3, 6.7). Pour ce projet, l'important est que
+**les 4 aient exactement la même version** via Unity Hub, sinon le projet partagé se casse.
+*(À confirmer avec Léonard.)*
 
 ## Démarrage (dans l'ordre)
 
